@@ -25,5 +25,11 @@
   "browserslist": "> 0.5%, last 2 versions, not dead",
   "staticFiles": {
     "staticPath": "assets"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.3.0": true,
+    "@swc/core@1.16.1": true,
+    "lmdb@2.8.5": true,
+    "msgpackr-extract@3.0.4": true
   }
 }
