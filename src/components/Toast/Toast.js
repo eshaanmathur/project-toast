@@ -27,7 +27,6 @@ function Toast({ children: message, variant, onDissmiss }) {
 
 			<button className={styles.closeButton} onClick={onDissmiss} aria-label="Dismiss message" aria-live="off">
 				<X size={24} />
-				<VisuallyHidden>Dismiss message</VisuallyHidden>
 			</button>
 		</div>
 	);
